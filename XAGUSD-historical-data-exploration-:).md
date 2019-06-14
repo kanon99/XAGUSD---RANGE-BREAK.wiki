@@ -69,3 +69,6 @@ Start digging for gold ！
 
 **_There are seven columns name:  'yyyy-mm-dd','time','open','high','low','close' and 'volume'. We've got one minute of graph data change information every day._**
 
+***
+
+## Now let's talking about the RangeBreak strategy
