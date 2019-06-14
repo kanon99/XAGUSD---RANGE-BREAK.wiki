@@ -31,7 +31,7 @@ Start digging for gold ！
 	 dtypes: float64(4), int64(3), object(1)
 	 memory usage: 203.8+ MB
 
-`#explore data analysis ` 
+**Explore data analysis**
 
 `data.head()`
 
@@ -53,4 +53,6 @@ Start digging for gold ！
 	50%	2.012122e+07	1.218000e+05	1.693000e+01	1.693000e+01	1.693000e+01	1.693000e+01	4.0
 	75%	2.016100e+07	1.652000e+05	2.177000e+01	2.178000e+01	2.177000e+01	2.177000e+01	4.0
 	max	2.019053e+07	2.359000e+05	4.969000e+01	4.978000e+01	4.954000e+01	4.964000e+01	4.0
+
+**Now we get the seven column and the column name is 'yyyy-mm-dd','time','open','high','low','close' and 'volume'. We've got one minute of graph data change information every day.**
 
