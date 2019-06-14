@@ -72,3 +72,17 @@ Start digging for gold ！
 ***
 
 ## Now let's talking about the RangeBreak strategy
+
+what's the RangeBreak ?
+
+RangeBreak is a trade strategy  :
+
+* _Upper track = opening price + (yesterday's highest price - yesterday's lowest price) ×N_
+
+* _Lower track = opening price - (yesterday's highest price - yesterday's lowest price) ×N_
+
+* _Buy when the price breaks the upper track and sell when the price breaks the lower track._
+
+_**It sounds like a very sample game . Do you wanna play the game with me ? If you will feel irritable and boring in the end of the game , The only thing you can do is hold on and keep your mind .**_
+
+Now you might be wondering how can you test this strategy against historical data 
